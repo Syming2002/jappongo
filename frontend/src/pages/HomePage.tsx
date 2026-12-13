@@ -1,11 +1,19 @@
+import { useEffect } from "react";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
 import Section from "../components/Section";
 import Sidebar from "../components/Sidebar";
 
 import "../css/pages.css";
+import { testBackend } from "../utils/test";
 
 function HomePage() {
+  useEffect(() => {
+    testBackend()
+      .then((data) => console.log(data))
+      .catch((error) => console.error(error));
+  }, []);
+
   return (
     <div className="home-page-div">
       <div className="home-page-wrapper">
