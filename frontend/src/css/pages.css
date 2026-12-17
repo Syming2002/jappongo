@@ -1,7 +1,8 @@
+@charset "UTF-8";
 @font-face {
-  font-family: Yu Mincho;
+  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", Osaka, メイリオ, Meiryo, "ＭＳ Ｐゴシック", "MS PGothic", "ＭＳ ゴシック", "MS Gothic", "Noto Sans CJK JP", TakaoPGothic, sans-serif;
   font-display: swap;
-  src: url("/src/assets/fonts/yumin.ttf");
+  src: url("../assets/fonts/FurifontSans-Regular.woff2");
 }
 .home-page-div {
   min-height: 100%;
@@ -428,4 +429,4 @@
     margin-top: 25px;
     padding-bottom: 25px;
   }
-}
+}/*# sourceMappingURL=pages.css.map */

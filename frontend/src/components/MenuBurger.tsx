@@ -10,6 +10,7 @@ function MenuBurger({ toggle, handleMenuBurgerClick }: MenuBurgerProps) {
     <button
       className={toggle ? "menu-burger-button-active" : "menu-burger-button"}
       onClick={handleMenuBurgerClick}
+      aria-label="menu-burger"
     >
       <span className={toggle ? "bar bar-1-active" : "bar bar-1"}></span>
       <span className={toggle ? "bar bar-2-active" : "bar bar-2"}></span>

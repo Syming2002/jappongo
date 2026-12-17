@@ -31,6 +31,10 @@
 }
 
 .flip-card-inner-div:hover {
+  transform: rotateY(180deg);
+}
+
+.flip-card-inner-div:hover {
   .home-card-front,
   .home-card-back {
     transition: background-color 0.3s ease-in-out;

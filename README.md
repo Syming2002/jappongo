@@ -1,6 +1,6 @@
-# Japongo
+# Jappongo
 
-This website called Japongo is a website for learning japanese language
+This website called Jappongo is a website for learning japanese language
 
 ## Features (and futures features)
 

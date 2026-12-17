@@ -34,7 +34,7 @@ function HomePageSection() {
       <div className={`flip-card${isFlipped ? " flipped" : ""}`}>
         <div onClick={() => onFlipHomeCard()} className="flip-card-inner-div">
           <section className="home-section home-card-front">
-            Welcome on Japongo, a website to learn the japanese language. On
+            Welcome on Jappongo, a website to learn the japanese language. On
             this website you'll find all the needs to learn the japaense
             language. Be careful, I'm not a japanese teacher, I created this
             website with passion because I love the japanese culture. During

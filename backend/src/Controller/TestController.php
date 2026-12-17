@@ -13,7 +13,7 @@ final class TestController extends AbstractController
     {
         return $this->json([
             'status' => 'success',
-            'message' => 'Japongo Symfony API is working !',
+            'message' => 'Jappongo Symfony API is working !',
         ]);
     }
 }

@@ -1,7 +1,8 @@
+@charset "UTF-8";
 @font-face {
-  font-family: Yu Mincho;
+  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", Osaka, メイリオ, Meiryo, "ＭＳ Ｐゴシック", "MS PGothic", "ＭＳ ゴシック", "MS Gothic", "Noto Sans CJK JP", TakaoPGothic, sans-serif;
   font-display: swap;
-  src: url("/src/assets/fonts/yumin.ttf");
+  src: url("../assets/fonts/FurifontSans-Regular.woff2");
 }
 #logo {
   display: flex;
@@ -9,7 +10,8 @@
   flex-direction: row-reverse;
   background: none;
   border: none;
-  width: 100px;
+  width: -moz-fit-content;
+  width: fit-content;
   height: 140px;
   position: relative;
   margin: 0 auto;
@@ -70,12 +72,13 @@ nav {
 
 .nav-link {
   background-color: #27221f;
-  width: 150px;
+  width: clamp(100px, 15vw, 150px);
+  box-sizing: border-box;
   height: 60px;
-  padding: 10px;
+  padding: 12px;
   border-radius: 10px;
   color: #ffffff;
-  font-size: 24px;
+  font-size: 1.8rem;
   text-decoration: none;
   transform: translateY(0%);
   transition: transform 0.5s ease;
@@ -123,4 +126,4 @@ nav {
   #logo {
     margin-top: 150px;
   }
-}
+}/*# sourceMappingURL=header.css.map */

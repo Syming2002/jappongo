@@ -2,12 +2,13 @@
 
 @mixin navbar-link {
   background-color: $sumo_iro;
-  width: 150px;
+  width: clamp(100px, 15vw, 150px);
+  box-sizing: border-box;
   height: 60px;
-  padding: 10px;
+  padding: 12px;
   border-radius: 10px;
   color: $white;
-  font-size: 24px;
+  font-size: clamp(1.6rem, 1.8rem, 2rem);
   text-decoration: none;
 }
 
@@ -77,7 +78,7 @@
     2px 3px 20px black,
     0 0 60px #8a4d0f inset;
   background-color: $japanese_white;
-  font-size: 30px;
+  font-size: 2.8rem;
   width: calc(50vw - 10vw);
   height: fit-content;
 }

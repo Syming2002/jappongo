@@ -10,7 +10,7 @@ interface FooterProps {
 
 function Footer({ version, footerClassName, footerHrClassName }: FooterProps) {
   function onGithublogoClick(): To {
-    return "https://github.com/Syming2002/japongo";
+    return "https://github.com/Syming2002/jappongo";
   }
 
   return (
@@ -18,7 +18,7 @@ function Footer({ version, footerClassName, footerHrClassName }: FooterProps) {
       <div id="footer-wrapper">
         <hr className={footerHrClassName} />
         <div id="footer-div">
-          <Link to={onGithublogoClick()}>
+          <Link aria-label="github-repository" to={onGithublogoClick()}>
             <div id="github-logo-div">
               <FaGithub className="github-logo" />
             </div>
