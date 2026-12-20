@@ -1,9 +1,3 @@
-@charset "UTF-8";
-@font-face {
-  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", Osaka, メイリオ, Meiryo, "ＭＳ Ｐゴシック", "MS PGothic", "ＭＳ ゴシック", "MS Gothic", "Noto Sans CJK JP", TakaoPGothic, sans-serif;
-  font-display: swap;
-  src: url("../assets/fonts/FurifontSans-Regular.woff2");
-}
 .particle-section-wrapper {
   margin-top: 50px;
   height: 100vh;
