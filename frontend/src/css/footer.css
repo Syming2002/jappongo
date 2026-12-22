@@ -40,14 +40,14 @@
   }
   .github-logo {
     color: #27221f;
-    font-size: 30px;
+    font-size: clamp(2.4rem, 2vw, 3rem);
   }
   .version-paragraph {
-    font-size: 30px;
+    font-size: clamp(2.4rem, 6vw, 3rem);
     text-align: center;
   }
 }
-@media (width > 425px) and (width <= 768px) {
+@media (width <= 768px) {
   .main-footer {
     display: none;
   }
@@ -62,10 +62,10 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 75px;
-    height: 75px;
+    width: clamp(50px, 5vw, 75px);
+    height: clamp(50px, 5vw, 75px);
     border-radius: 10px;
-    box-shadow: 2px 3px 20px black, 0 0 20px #8a4d0f inset;
+    box-shadow: 2px 3px 20px black, 0 0 clamp(1rem, 2vw, 3.6rem) #8a4d0f inset;
     background-color: #eee6d9;
   }
   #github-logo-div:hover {
@@ -77,84 +77,10 @@
   }
   .github-logo {
     color: #27221f;
-    font-size: 36px;
+    font-size: clamp(24px, 2vw, 36px);
   }
   .version-paragraph {
-    font-size: 28px;
-    text-align: center;
-  }
-}
-@media (width > 375px) and (width <= 425px) {
-  .main-footer {
-    display: none;
-  }
-  #footer-div {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 20px;
-    gap: 10px;
-  }
-  #github-logo-div {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 75px;
-    height: 75px;
-    border-radius: 10px;
-    box-shadow: 2px 3px 20px black, 0 0 20px #8a4d0f inset;
-    background-color: #eee6d9;
-  }
-  #github-logo-div:hover {
-    transition: background-color 0.2s ease-in-out;
-    background-color: #27221f;
-  }
-  #github-logo-div:hover .github-logo {
-    color: #ffffff;
-  }
-  .github-logo {
-    color: #27221f;
-    font-size: 24px;
-  }
-  .version-paragraph {
-    font-size: 18px;
-    text-align: center;
-  }
-}
-@media (width <= 375px) {
-  .main-footer {
-    display: none;
-  }
-  #footer-div {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 20px;
-    gap: 10px;
-  }
-  #github-logo-div {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 50px;
-    height: 50px;
-    border-radius: 10px;
-    box-shadow: 2px 3px 20px black, 0 0 20px #8a4d0f inset;
-    background-color: #eee6d9;
-  }
-  #github-logo-div:hover {
-    transition: background-color 0.2s ease-in-out;
-    background-color: #27221f;
-  }
-  #github-logo-div:hover .github-logo {
-    color: #ffffff;
-  }
-  .github-logo {
-    color: #27221f;
-    font-size: 24px;
-  }
-  .version-paragraph {
-    font-size: 18px;
+    font-size: clamp(1.6rem, 4vw, 24px);
     text-align: center;
   }
 }/*# sourceMappingURL=footer.css.map */

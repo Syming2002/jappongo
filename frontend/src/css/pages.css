@@ -24,7 +24,8 @@
 #kanji-jlpt-category-list-div {
   display: flex;
   justify-content: center;
-  gap: 50px;
+  flex-wrap: wrap;
+  gap: clamp(0.5rem, 4vw, 12rem);
   margin-top: 50px;
 }
 
@@ -183,11 +184,6 @@
   #kanji-category-list-main-title {
     margin-top: 25px;
   }
-  #kanji-jlpt-category-list-div {
-    flex-wrap: wrap;
-    align-items: center;
-    padding-bottom: 50px;
-  }
 }
 @media (width > 768px) {
   .filter-wrapper {
@@ -247,10 +243,8 @@
   }
 }
 @media (width <= 768px) {
-  #kanji-jlpt-category-list-div {
-    flex-wrap: wrap;
-    align-items: center;
-    padding-bottom: 50px;
+  #kanji-category-list-main-title {
+    margin-top: 50px;
   }
   .filter-wrapper {
     display: flex;
@@ -379,13 +373,6 @@
     text-align: center;
     margin-top: 25px;
   }
-  #kanji-jlpt-category-list-div {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 30px;
-    margin-top: 30px;
-  }
 }
 @media (width <= 375px) {
   #hiragana-title {
@@ -414,13 +401,5 @@
   #kanji-category-list-main-title {
     text-align: center;
     margin-top: 25px;
-  }
-  #kanji-jlpt-category-list-div {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 25px;
-    padding-bottom: 25px;
   }
 }/*# sourceMappingURL=pages.css.map */
