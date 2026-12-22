@@ -5,30 +5,29 @@
   grid-template-columns: repeat(5, 1fr);
   justify-content: center;
   flex-wrap: wrap;
-  gap: calc(120px - 15px);
+  gap: clamp(0.5rem, 3vw, 12rem);
 }
 
 .kana-card-table {
-  border-radius: 10px;
   box-shadow:
     2px 3px 20px black,
-    0 0 60px #8a4d0f inset;
+    0 0 clamp(1rem, 4vw, 3.6rem) #8a4d0f inset;
   background-color: $japanese_white;
   border-radius: 10px;
   text-align: center;
-  font-size: 56px;
-  width: calc(180px - 25px);
+  font-size: clamp(0.5rem, 5vw, 220px);
+  width: clamp(0.5rem, 14vw, 220px);
+  padding: clamp(0.5rem, 1vw, 220px);
 }
 
 .kana-card-table-empty {
-  width: 180px;
+  width: clamp(0.5rem, 8vw, 220px);
   border-style: none;
 }
 
-#kana-romaji-hr {
-  margin: 0 auto;
-  width: 75%;
-  border: 1px solid $sumo_iro;
+.three-letter-romaji-text {
+  // margin-top: clamp(0px, 2vw, 32px);
+  font-size: clamp(1.8rem, 5vw, 10rem);
 }
 
 .kanji-category-link {
@@ -105,9 +104,9 @@
 }
 
 .grammar-selection-card-div {
-  width: 125px;
   height: 175px;
-  padding: 25px;
+  width: clamp(100px, 24vw, 150px);
+  padding: clamp(0.5rem, 1vw, 220px);
   border-radius: 10%;
   box-shadow:
     2px 3px 20px black,
@@ -135,7 +134,7 @@
 
 .particle-paragraph {
   text-align: center;
-  font-size: 2.4rem;
+  font-size: clamp(1.6rem, 6vw, 2rem);
 }
 
 .grammar-selection-card-div:hover {
@@ -149,30 +148,30 @@
 }
 
 @media (width > 1024px) and (width <= 1440px) {
-  .kana-table-row {
-    gap: 50px;
-  }
+  // .kana-table-row {
+  //   gap: 50px;
+  // }
 
-  .kana-card-table {
-    font-size: 56px;
-    width: 180px;
-  }
+  // .kana-card-table {
+  //   font-size: 56px;
+  //   width: 180px;
+  // }
 
-  .kana-card-table-empty {
-    width: 180px;
-    border-style: none;
-  }
+  // .kana-card-table-empty {
+  //   width: 180px;
+  //   border-style: none;
+  // }
 
-  #kana-romaji-hr {
-    margin: 0 auto;
-    width: 75%;
-  }
+  // #kana-romaji-hr {
+  //   margin: 0 auto;
+  //   width: 75%;
+  // }
 
-  .grammar-selection-card-div {
-    p {
-      font-size: 2.1rem;
-    }
-  }
+  // .grammar-selection-card-div {
+  //   p {
+  //     font-size: 2.1rem;
+  //   }
+  // }
 }
 
 @media (width > 1024px) {
@@ -193,123 +192,123 @@
 }
 
 @media (width > 768px) and (width <= 1024px) {
-  .kana-table-row {
-    gap: 25px;
-  }
+  // .kana-table-row {
+  //   gap: 25px;
+  // }
 
-  .kana-card-table {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    font-size: 56px;
-    width: 150px;
-    height: 200px;
-    gap: 15px;
-  }
+  // .kana-card-table {
+  //   display: flex;
+  //   flex-direction: column;
+  //   justify-content: center;
+  //   font-size: 56px;
+  //   width: 150px;
+  //   height: 200px;
+  //   gap: 15px;
+  // }
 
-  .kana-card-table-empty {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    width: 150px;
-    height: 200px;
-    gap: 15px;
-    padding: 10px;
-    border-style: none;
-  }
+  // .kana-card-table-empty {
+  //   display: flex;
+  //   flex-direction: column;
+  //   justify-content: center;
+  //   width: 150px;
+  //   height: 200px;
+  //   gap: 15px;
+  //   padding: 10px;
+  //   border-style: none;
+  // }
 
-  .kana-text {
-    font-size: 4.2rem;
-    text-align: center;
-  }
+  // .kana-text {
+  //   font-size: 4.2rem;
+  //   text-align: center;
+  // }
 
-  #kana-romaji-hr {
-    margin: 0 auto;
-    width: 50%;
-  }
+  // #kana-romaji-hr {
+  //   margin: 0 auto;
+  //   width: 50%;
+  // }
 
-  .three-letter-romaji-text {
-    font-size: 4.2rem;
-  }
+  // .three-letter-romaji-text {
+  //   font-size: 4.2rem;
+  // }
 
-  .romaji-text {
-    font-size: 4.2rem;
-    text-align: center;
-  }
+  // .romaji-text {
+  //   font-size: 4.2rem;
+  //   text-align: center;
+  // }
 
-  .kanji-card {
-    font-size: 50px;
-    border-radius: 10px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 45px;
+  // .kanji-card {
+  //   font-size: 50px;
+  //   border-radius: 10px;
+  //   display: flex;
+  //   flex-direction: column;
+  //   align-items: center;
+  //   justify-content: center;
+  //   gap: 45px;
 
-    box-shadow:
-      2px 3px 20px black,
-      0 0 40px #8a4d0f inset;
+  //   box-shadow:
+  //     2px 3px 20px black,
+  //     0 0 40px #8a4d0f inset;
 
-    border-style: "1px solid $sumo_iro";
-    width: 175px;
-    height: 150px;
-  }
+  //   border-style: "1px solid $sumo_iro";
+  //   width: 175px;
+  //   height: 150px;
+  // }
 
-  .grammar-selection-card-div {
-    p {
-      font-size: 2.1rem;
-    }
-  }
+  // .grammar-selection-card-div {
+  //   p {
+  //     font-size: 2.1rem;
+  //   }
+  // }
 }
 
 @media (width > 425px) and (width <= 768px) {
-  .kana-table-row {
-    gap: 25px;
-  }
+  // .kana-table-row {
+  //   gap: 25px;
+  // }
 
-  .kana-card-table {
-    font-size: 75px;
-    display: flex;
-    box-shadow:
-      2px 3px 20px black,
-      0 0 30px #8a4d0f inset;
-    flex-direction: column;
-    justify-content: center;
-    width: 100px;
-    height: 150px;
-    padding: 10px;
-    gap: 10px;
-  }
+  // .kana-card-table {
+  //   font-size: 75px;
+  //   display: flex;
+  //   box-shadow:
+  //     2px 3px 20px black,
+  //     0 0 30px #8a4d0f inset;
+  //   flex-direction: column;
+  //   justify-content: center;
+  //   width: 100px;
+  //   height: 150px;
+  //   padding: 10px;
+  //   gap: 10px;
+  // }
 
-  .kana-card-table-empty {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    width: 100px;
-    height: 150px;
-    padding: 10px;
-    border-style: none;
-  }
+  // .kana-card-table-empty {
+  //   display: flex;
+  //   flex-direction: column;
+  //   justify-content: center;
+  //   width: 100px;
+  //   height: 150px;
+  //   padding: 10px;
+  //   border-style: none;
+  // }
 
-  .kana-text {
-    font-size: 25px;
-    text-align: center;
-  }
+  // .kana-text {
+  //   font-size: 25px;
+  //   text-align: center;
+  // }
 
-  #kana-romaji-hr {
-    margin: 0 auto;
-    width: 75%;
-  }
+  // #kana-romaji-hr {
+  //   margin: 0 auto;
+  //   width: 75%;
+  // }
 
-  .three-letter-romaji-text {
-    font-size: 2.5rem;
-    text-align: center;
-  }
+  // .three-letter-romaji-text {
+  //   font-size: 2.5rem;
+  //   text-align: center;
+  // }
 
-  .romaji-text {
-    font-size: 2.5rem;
-    text-align: center;
-  }
+  // .romaji-text {
+  //   font-size: 2.5rem;
+  //   text-align: center;
+  // }
 
   .kanji-card {
     font-size: 50px;
@@ -327,64 +326,64 @@
     height: 185px;
   }
 
-  .grammar-selection-card-div {
-    box-shadow:
-      2px 3px 20px black,
-      0 0 30px #8a4d0f inset;
+  // .grammar-selection-card-div {
+  //   box-shadow:
+  //     2px 3px 20px black,
+  //     0 0 30px #8a4d0f inset;
 
-    p {
-      font-size: 2rem;
-    }
-  }
+  //   p {
+  //     font-size: 2rem;
+  //   }
+  // }
 }
 
 @media (width > 375px) and (width <= 425px) {
-  .kana-table-row {
-    gap: 20px;
-  }
+  // .kana-table-row {
+  //   gap: 20px;
+  // }
 
-  .kana-card-table {
-    font-size: 75px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    box-shadow:
-      2px 3px 20px black,
-      0 0 30px #8a4d0f inset;
-    width: 50px;
-    height: 110px;
-    padding: 10px;
-    gap: 10px;
-  }
+  // .kana-card-table {
+  //   font-size: 75px;
+  //   display: flex;
+  //   flex-direction: column;
+  //   justify-content: center;
+  //   box-shadow:
+  //     2px 3px 20px black,
+  //     0 0 30px #8a4d0f inset;
+  //   width: 50px;
+  //   height: 110px;
+  //   padding: 10px;
+  //   gap: 10px;
+  // }
 
-  .kana-card-table-empty {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    width: 50px;
-    height: 110px;
-    padding: 10px;
-    border-style: none;
-  }
+  // .kana-card-table-empty {
+  //   display: flex;
+  //   flex-direction: column;
+  //   justify-content: center;
+  //   width: 50px;
+  //   height: 110px;
+  //   padding: 10px;
+  //   border-style: none;
+  // }
 
-  .kana-text {
-    font-size: 25px;
-    text-align: center;
-  }
+  // .kana-text {
+  //   font-size: 25px;
+  //   text-align: center;
+  // }
 
-  #kana-romaji-hr {
-    margin: 0 auto;
-    width: 75%;
-  }
+  // #kana-romaji-hr {
+  //   margin: 0 auto;
+  //   width: 75%;
+  // }
 
-  .three-letter-romaji-text {
-    font-size: 1.6rem;
-  }
+  // .three-letter-romaji-text {
+  //   font-size: 1.6rem;
+  // }
 
-  .romaji-text {
-    font-size: 2rem;
-    text-align: center;
-  }
+  // .romaji-text {
+  //   font-size: 2rem;
+  //   text-align: center;
+  // }
 
   .kanji-card {
     font-size: 20px;
@@ -403,11 +402,11 @@
     height: 125px;
   }
 
-  .grammar-selection-card-div {
-    p {
-      font-size: 2rem;
-    }
-  }
+  // .grammar-selection-card-div {
+  //   p {
+  //     font-size: 2rem;
+  //   }
+  // }
 }
 
 @media (width > 320px) and (width <= 375px) {
@@ -429,61 +428,61 @@
     height: 125px;
   }
 
-  .grammar-selection-card-div {
-    p {
-      font-size: 2rem;
-    }
-  }
+  // .grammar-selection-card-div {
+  //   p {
+  //     font-size: 2rem;
+  //   }
+  // }
 }
 
 @media (width <= 375px) {
-  .kana-table-row {
-    gap: 10px;
-  }
+  // .kana-table-row {
+  //   gap: 10px;
+  // }
 
-  .kana-card-table {
-    font-size: 75px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    box-shadow:
-      2px 3px 20px black,
-      0 0 30px #8a4d0f inset;
-    background-color: $japanese_white;
-    width: 50px;
-    height: 110px;
-    padding: 10px;
-    gap: 10px;
-  }
+  // .kana-card-table {
+  //   font-size: 75px;
+  //   display: flex;
+  //   flex-direction: column;
+  //   justify-content: center;
+  //   box-shadow:
+  //     2px 3px 20px black,
+  //     0 0 30px #8a4d0f inset;
+  //   background-color: $japanese_white;
+  //   width: 50px;
+  //   height: 110px;
+  //   padding: 10px;
+  //   gap: 10px;
+  // }
 
-  .kana-card-table-empty {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    width: 50px;
-    height: 110px;
-    padding: 10px;
-    border-style: none;
-  }
+  // .kana-card-table-empty {
+  //   display: flex;
+  //   flex-direction: column;
+  //   justify-content: center;
+  //   width: 50px;
+  //   height: 110px;
+  //   padding: 10px;
+  //   border-style: none;
+  // }
 
-  .kana-text {
-    font-size: 2.5rem;
-    text-align: center;
-  }
+  // .kana-text {
+  //   font-size: 2.5rem;
+  //   text-align: center;
+  // }
 
-  #kana-romaji-hr {
-    margin: 0 auto;
-    width: 75%;
-  }
+  // #kana-romaji-hr {
+  //   margin: 0 auto;
+  //   width: 75%;
+  // }
 
-  .three-letter-romaji-text {
-    font-size: 1.5rem;
-  }
+  // .three-letter-romaji-text {
+  //   font-size: 1.5rem;
+  // }
 
-  .romaji-text {
-    font-size: 1.8rem;
-    text-align: center;
-  }
+  // .romaji-text {
+  //   font-size: 1.8rem;
+  //   text-align: center;
+  // }
 }
 
 @media (width <= 320px) {
@@ -504,9 +503,9 @@
     height: 125px;
   }
 
-  .grammar-selection-card-div {
-    p {
-      font-size: 2rem;
-    }
-  }
+  // .grammar-selection-card-div {
+  //   p {
+  //     font-size: 2rem;
+  //   }
+  // }
 }

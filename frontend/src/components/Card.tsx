@@ -70,7 +70,7 @@ function KanaCard({ kana, romaji }: KanaCardProps) {
           className={kana === " " ? "kana-card-table-empty" : "kana-card-table"}
         >
           <p className={kana === " " ? "" : "kana-text"}>{kana}</p>
-          {kana !== " " && <hr id="kana-romaji-hr" />}
+
           <p
             className={
               kana === " "

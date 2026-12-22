@@ -13,7 +13,7 @@ function KanaPage() {
     <>
       <Header />
       <Sidebar />
-      <h1 id="hiragana-title">Tableau des Hiragana</h1>
+      <h1 id="hiragana-title">Hiragana Table</h1>
       <table className="kana-table">
         <tbody>
           <KanaTableRow kanaArray={kana} isHiragana={true} />
@@ -22,7 +22,7 @@ function KanaPage() {
       <div className="kana-hr-wrapper">
         <hr id="kana-page-hr" />
       </div>
-      <h1 id="katakana-title">Tableau des Katakana</h1>
+      <h1 id="katakana-title">Katakana Table</h1>
       <table className="kana-table">
         <tbody>
           <KanaTableRow kanaArray={kana} isHiragana={false} />
