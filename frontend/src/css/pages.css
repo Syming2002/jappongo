@@ -13,10 +13,6 @@
   justify-content: center;
 }
 
-.kanji-category-list-div {
-  height: 100%;
-}
-
 #kanji-category-list-main-title {
   text-align: center;
 }
@@ -243,6 +239,9 @@
   }
 }
 @media (width <= 768px) {
+  .kanji-category-list-div {
+    padding-bottom: 50px;
+  }
   #kanji-category-list-main-title {
     margin-top: 50px;
   }

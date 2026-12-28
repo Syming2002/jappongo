@@ -15,10 +15,6 @@
   justify-content: center;
 }
 
-.kanji-category-list-div {
-  height: 100%;
-}
-
 #kanji-category-list-main-title {
   text-align: center;
 }
@@ -278,15 +274,13 @@
 }
 
 @media (width <= 768px) {
+  .kanji-category-list-div {
+    padding-bottom: 50px;
+  }
+
   #kanji-category-list-main-title {
     margin-top: 50px;
   }
-
-  // #kanji-jlpt-category-list-div {
-  //   flex-wrap: wrap;
-  //   align-items: center;
-  //   padding-bottom: 50px;
-  // }
 
   .filter-wrapper {
     display: flex;
@@ -442,14 +436,6 @@
     text-align: center;
     margin-top: 25px;
   }
-
-  // #kanji-jlpt-category-list-div {
-  //   display: flex;
-  //   flex-wrap: wrap;
-  //   justify-content: center;
-  //   gap: 30px;
-  //   margin-top: 30px;
-  // }
 }
 
 @media (width <= 375px) {
@@ -485,13 +471,4 @@
     text-align: center;
     margin-top: 25px;
   }
-
-  // #kanji-jlpt-category-list-div {
-  //   display: flex;
-  //   flex-wrap: wrap;
-  //   justify-content: center;
-  //   gap: 15px;
-  //   margin-top: 25px;
-  //   padding-bottom: 25px;
-  // }
 }
