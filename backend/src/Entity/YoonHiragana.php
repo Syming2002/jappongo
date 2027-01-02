@@ -13,7 +13,7 @@ class YoonHiragana
     #[ORM\Column]
     private ?int $id = null;
 
-    #[ORM\Column(length: 2)]
+    #[ORM\Column(length: 2, nullable: false)]
     private ?string $yoonHiraganaCharacter = null;
 
     public function getId(): ?int

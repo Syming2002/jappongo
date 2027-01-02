@@ -13,7 +13,7 @@ class YoonKatakana
     #[ORM\Column]
     private ?int $id = null;
 
-    #[ORM\Column(length: 2)]
+    #[ORM\Column(length: 2, nullable: false)]
     private ?string $yoonKatakanaCharacter = null;
 
     public function getId(): ?int
